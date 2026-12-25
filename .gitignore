@@ -1,0 +1,23 @@
+# 本地账号配置（密码经 DPAPI 加密，仅限当前 Windows 用户）
+campus_login_config.xml
+
+# 运行日志、锁文件与浏览器调试产物
+campus_login.log
+campus_login.lock
+browser_debug/
+
+# 本地工作记忆
+.workbuddy/
+
+# 发布包及第三方运行时（包含二进制文件和本地使用记录）
+发布包/
+*.zip
+
+# 含个人学号的可行性分析报告
+校园网自动登录_可行性分析报告.md
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
